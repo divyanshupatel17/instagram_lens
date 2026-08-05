@@ -1,0 +1,74 @@
+IGLens — social posts (casual, not salesy)
+Repo: https://github.com/divyanshupatel17/instagram_lens
+
+Tip: lead with the personal story, not the product. Reply to comments. Don't spam
+the same text everywhere on the same day — space them out.
+
+============================================================
+REDDIT  (r/InstagramMarketing, r/Instagram, r/SideProject, r/chrome_extensions)
+============================================================
+Title: I got annoyed checking who doesn't follow me back, so I built a tiny tool for it
+
+Body:
+I kept manually scrolling to figure out who doesn't follow me back on Instagram,
+and every "tool" I found wanted a login or money. So I made a small browser
+extension that just shows it in a side panel — followers, following, and a
+mutual / non-mutual badge on each. It runs on your own logged-in session, nothing
+leaves your browser, no account/signup.
+
+It's free and open source (MIT), so you can read every line or self-build it.
+Would love if someone tries it and tells me what breaks — Instagram changes its
+internals a lot, so bug reports / PRs are very welcome.
+
+Repo: https://github.com/divyanshupatel17/instagram_lens
+
+============================================================
+X / TWITTER  (thread or single)
+============================================================
+made a tiny chrome side-panel thing to see who doesn't follow me back on instagram
+
+runs on your own session, 100% local, no login, no paywall. open source so you can
+just read the code or fix it 👇
+
+https://github.com/divyanshupatel17/instagram_lens
+
+(found a bug? open an issue, i'll fix it)
+
+--- shorter alt ---
+scratched my own itch: a free open-source extension that shows who doesn't follow
+you back on IG, right in the browser side panel. all local. PRs/bugs welcome 🙏
+https://github.com/divyanshupatel17/instagram_lens
+
+============================================================
+QUORA  (answer to "How do I see who doesn't follow me back on Instagram?")
+============================================================
+You can do it manually, but it's tedious. I ended up building a small free,
+open-source browser extension for exactly this — it opens a side panel and shows
+your followers/following with a mutual / non-mutual badge, and can remove or
+unfollow the non-mutual ones one at a time.
+
+It works with your own logged-in session, everything stays in your browser (no
+signup, no servers), and the code is public so you can verify it yourself or
+contribute:
+
+https://github.com/divyanshupatel17/instagram_lens
+
+If you try it and something breaks, feel free to open an issue — happy to fix.
+
+============================================================
+LINKEDIN  (optional, slightly more "builder" tone)
+============================================================
+Small weekend project I open-sourced: a browser extension that shows who doesn't
+follow you back on Instagram, in a side panel, using your own session — fully
+local, no signup, MIT licensed.
+
+I'd genuinely appreciate feedback, bug reports, or contributions. Instagram's
+internals shift often, so more eyes help a lot.
+
+https://github.com/divyanshupatel17/instagram_lens
+
+============================================================
+ONE-LINER  (for bios, comments, DMs)
+============================================================
+Free & open-source IG side-panel tool to see who doesn't follow you back — all
+local, no login: https://github.com/divyanshupatel17/instagram_lens

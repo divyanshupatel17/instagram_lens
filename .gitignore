@@ -1,0 +1,27 @@
+# Untracked local working area (archive, build output, scratch)
+.local/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Node (not used at runtime, but in case tooling is added)
+node_modules/
+npm-debug.log*
+
+# Build / packaging artifacts
+*.zip
+*.crx
+*.pem
+dist/
+build/
+
+# Temp icon render files
+design/icons/_render_*.svg
+design/icons/_r.svg
